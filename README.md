@@ -110,9 +110,3 @@ Antes de ejecutar el proyecto, asegúrate de tener instalados los siguientes pro
 ```
 
 ---
-
-## 📬 Contacto
-
-Si tienes alguna pregunta o deseas saber más sobre el proyecto, no dudes en contactarme a través de:
-
-- **Correo electrónico**: [rosasramirez753@gmail.com](Email:rosasramirez753@gmail.com)
