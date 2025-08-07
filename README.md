@@ -6,12 +6,6 @@
   </h2>
 </div>
 
-<p align="center">
-    <a href="https://github.com/Dev-Asfix/Foro-Hub/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Dev-Asfix/Foro-Hub?style=for-the-badge" alt="License"></a>
-    <a href="https://github.com/Dev-Asfix/Foro-Hub/issues"><img src="https://img.shields.io/github/issues/Dev-Asfix/Foro-Hub?style=for-the-badge" alt="Open Issues"></a>
-    <a href="https://github.com/Dev-Asfix/Foro-Hub/graphs/contributors"><img src="https://img.shields.io/github/contributors/Dev-Asfix/Foro-Hub?style=for-the-badge" alt="Contributors"></a>
-</p>
-
 
 
 <div align="center">
@@ -114,10 +108,6 @@ Antes de ejecutar el proyecto, asegúrate de tener instalados los siguientes pro
   ```bash
   gradle bootRun
 ```
-
-## 📜 Licencia
-
-Este proyecto está bajo la **Licencia MIT**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
 
 ---
 
